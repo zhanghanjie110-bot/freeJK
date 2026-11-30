@@ -6,21 +6,36 @@
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
-      "server": "188.132.174.62",
-      "server_port": 42238,
-      "uuid": "d63b4d0c-dbec-403a-8597-8b4ab557337d",
+      "server": "game.celvixo.ir",
+      "server_port": 2087,
+      "uuid": "2ed3bdc1-1637-4cb7-3df9-7e7a0ccfec78",
       "transport": {
         "type": "ws",
-        "path": "/websocket"
+        "path": "/",
+        "headers": {
+          "Host": "cp.xelzano.ir"
+        }
       }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
-      "server": "107.181.155.27",
-      "server_port": 2089,
-      "method": "chacha20-ietf-poly1305",
-      "password": "lZZzfo1mqH7PqnloAogdi2XBhlgiofMy"
+      "server": "45.92.143.5",
+      "server_port": 443,
+      "uuid": "32161ae2-1a2d-4016-b765-0057247b366c",
+      "tls": {
+        "enabled": true,
+        "server_name": "b2f3fet.tr2.h1clayd.click",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE",
+          "short_id": "246659a22149b0bf"
+        }
+      }
     },
     {
       "type": "selector",
