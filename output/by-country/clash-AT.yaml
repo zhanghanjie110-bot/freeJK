@@ -30,7 +30,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇦🇹 奥地利 (Austria) 04 - xiaohe
-  server: ancient-haze-d203.vpnetwork3567.workers.dev
+  server: 104.21.44.113
   port: 443
   udp: true
   type: vless
@@ -41,6 +41,8 @@ proxies:
   network: ws
   ws-opts:
     path: /
+    headers:
+      Host: ancient-haze-d203.vpnetwork3567.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
