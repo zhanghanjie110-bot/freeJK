@@ -4,12 +4,25 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
-      "server": "64.49.13.137",
-      "server_port": 1080,
-      "method": "chacha20-ietf-poly1305",
-      "password": "CYj_TuJSAfdZY6WJhlhM_q2oQQq9wjIR"
+      "server": "37.221.76.116",
+      "server_port": 2092,
+      "uuid": "ca21222b-caf1-4418-b404-345ea713daa4",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI",
+          "short_id": "716b7eba38125f3a"
+        }
+      }
     },
     {
       "type": "selector",
