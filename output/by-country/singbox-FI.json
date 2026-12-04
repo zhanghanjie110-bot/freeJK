@@ -15,7 +15,7 @@
         "server_name": "bobaibiba.site",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "safari"
         },
         "reality": {
           "enabled": true,
@@ -27,49 +27,6 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 02 - xiaohe",
-      "server": "77.232.140.7",
-      "server_port": 443,
-      "uuid": "50414e45-4c5f-5a45-5553-5a447647929f",
-      "tls": {
-        "enabled": true,
-        "server_name": "bbz1x6eau6gs.88bahpu62r.workers.dev",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/stream/PANEL_ZEUS/5a447647929ffp=chrome",
-        "headers": {
-          "Host": "bbz1x6eau6gs.88bahpu62r.workers.dev"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 03 - xiaohe",
-      "server": "93.152.207.129",
-      "server_port": 443,
-      "uuid": "a3b65e6f-da5e-408b-ad9a-e3f648e6ccec",
-      "tls": {
-        "enabled": true,
-        "server_name": "eb8169g.fi21.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "LPqRbhd020-u9Lm1VtknigsaXl9NDG8a9JMzIM-VTw8",
-          "short_id": "c38562fdef3aacd2"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "7ca71fc7a469"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 04 - xiaohe",
       "server": "2.27.122.255",
       "server_port": 443,
       "uuid": "e307f400-d65e-4afd-bfe2-9a54deca5678",
@@ -79,7 +36,7 @@
         "server_name": "sun9-37.userapi.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -90,23 +47,13 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 05 - xiaohe",
-      "server": "77.83.247.149",
-      "server_port": 443,
-      "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
-          "short_id": "1b430b2d"
-        }
+      "tag": "🇫🇮 芬兰 (Finland) 03 - xiaohe",
+      "server": "45.144.234.157",
+      "server_port": 14430,
+      "uuid": "59b0d30e-9b29-4fda-a35c-b2901ec32db7",
+      "transport": {
+        "type": "ws",
+        "path": "/vless"
       }
     },
     {
@@ -116,9 +63,7 @@
         "auto",
         "🇫🇮 芬兰 (Finland) 01 - xiaohe",
         "🇫🇮 芬兰 (Finland) 02 - xiaohe",
-        "🇫🇮 芬兰 (Finland) 03 - xiaohe",
-        "🇫🇮 芬兰 (Finland) 04 - xiaohe",
-        "🇫🇮 芬兰 (Finland) 05 - xiaohe"
+        "🇫🇮 芬兰 (Finland) 03 - xiaohe"
       ]
     },
     {
@@ -127,9 +72,7 @@
       "outbounds": [
         "🇫🇮 芬兰 (Finland) 01 - xiaohe",
         "🇫🇮 芬兰 (Finland) 02 - xiaohe",
-        "🇫🇮 芬兰 (Finland) 03 - xiaohe",
-        "🇫🇮 芬兰 (Finland) 04 - xiaohe",
-        "🇫🇮 芬兰 (Finland) 05 - xiaohe"
+        "🇫🇮 芬兰 (Finland) 03 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
