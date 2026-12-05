@@ -1,0 +1,62 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇨🇾 塞浦路斯 (Cyprus) 01 - xiaohe
+  server: vde.b.qaz.it.com
+  port: 9543
+  udp: true
+  type: vless
+  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: firefox
+- name: 🇨🇾 塞浦路斯 (Cyprus) 02 - xiaohe
+  server: vde.b.qaz.it.com
+  port: 9543
+  udp: true
+  type: vless
+  uuid: fdbffe99-2c3f-4e6e-8f95-b630986fba22
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: firefox
+- name: 🇨🇾 塞浦路斯 (Cyprus) 03 - xiaohe
+  server: 648bddt.fi25.nodegate.club
+  port: 443
+  udp: true
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  tls: true
+  reality-opts:
+    public-key: rI00yc9GPRRtLLpiG1ni1Cx1_AM-UruH0Mp6zKm8ZTY
+    short-id: 2ded94f2e874a146
+  servername: 648bddt.fi25.nodegate.club
+  client-fingerprint: firefox
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇨🇾 塞浦路斯 (Cyprus) 01 - xiaohe
+  - 🇨🇾 塞浦路斯 (Cyprus) 02 - xiaohe
+  - 🇨🇾 塞浦路斯 (Cyprus) 03 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇨🇾 塞浦路斯 (Cyprus) 01 - xiaohe
+  - 🇨🇾 塞浦路斯 (Cyprus) 02 - xiaohe
+  - 🇨🇾 塞浦路斯 (Cyprus) 03 - xiaohe
+rules:
+- MATCH,PROXIES
