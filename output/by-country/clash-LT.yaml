@@ -5,19 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇹 立陶宛 (Lithuania) 01 - xiaohe
+  server: 195.238.126.84
+  port: 9039
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: qYEN5HX4JKeVCdEC
+- name: 🇱🇹 立陶宛 (Lithuania) 02 - xiaohe
   server: 195.238.126.20
   port: 9086
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: 37Z4TFCYhfxcpc9Q
-- name: 🇱🇹 立陶宛 (Lithuania) 02 - xiaohe
-  server: 195.238.126.20
-  port: 9002
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: b8KkNDjEd5QqFyRm
 - name: 🇱🇹 立陶宛 (Lithuania) 03 - xiaohe
   server: 195.238.126.20
   port: 9068
@@ -27,36 +27,64 @@ proxies:
   password: mwgRg9hRq3b4Qnwb
 - name: 🇱🇹 立陶宛 (Lithuania) 04 - xiaohe
   server: 195.238.126.20
-  port: 9045
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: Lp27rqyJq72bZsqX
-- name: 🇱🇹 立陶宛 (Lithuania) 05 - xiaohe
-  server: 195.238.126.20
   port: 9001
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: UkXRsXvR6buDMG2Y
+- name: 🇱🇹 立陶宛 (Lithuania) 05 - xiaohe
+  server: 195.238.126.20
+  port: 9002
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: b8KkNDjEd5QqFyRm
 - name: 🇱🇹 立陶宛 (Lithuania) 06 - xiaohe
+  server: 195.238.126.20
+  port: 9012
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: xaupMUvhptwxdDUg
+- name: 🇱🇹 立陶宛 (Lithuania) 07 - xiaohe
+  server: 195.238.126.20
+  port: 9008
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: y9VURyNzJWNRYEGQ
+- name: 🇱🇹 立陶宛 (Lithuania) 08 - xiaohe
   server: 195.238.126.20
   port: 9011
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: M3t2ZEQcMGRWBjRa
-- name: 🇱🇹 立陶宛 (Lithuania) 07 - xiaohe
-  server: app.streamru19.net
+- name: 🇱🇹 立陶宛 (Lithuania) 09 - xiaohe
+  server: 13.141.36.121
   port: 443
   udp: true
   type: vless
-  uuid: fa44c992-c27d-41b9-8831-2db3c7d5bacc
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  tls: true
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+  servername: bdc5a0t.lt1.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇱🇹 立陶宛 (Lithuania) 10 - xiaohe
+  server: 185.192.247.74
+  port: 2096
+  udp: true
+  type: vless
+  uuid: ccf2ef24-e32b-5835-8dc1-8aa5497d374b
   flow: xtls-rprx-vision
   tls: true
-  servername: app.streamru19.net
-  skip-cert-verify: false
-  client-fingerprint: firefox
+  reality-opts:
+    public-key: VlENbph-nv4ew_PNa88YYatzzLNdZpiYa4y_ACiz5Ss
+    short-id: 3350508d
+  servername: timeweb.com
+  client-fingerprint: qq
 proxy-groups:
 - name: PROXIES
   type: select
@@ -69,6 +97,9 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 05 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 06 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 07 - xiaohe
+  - 🇱🇹 立陶宛 (Lithuania) 08 - xiaohe
+  - 🇱🇹 立陶宛 (Lithuania) 09 - xiaohe
+  - 🇱🇹 立陶宛 (Lithuania) 10 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -81,5 +112,8 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 05 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 06 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 07 - xiaohe
+  - 🇱🇹 立陶宛 (Lithuania) 08 - xiaohe
+  - 🇱🇹 立陶宛 (Lithuania) 09 - xiaohe
+  - 🇱🇹 立陶宛 (Lithuania) 10 - xiaohe
 rules:
 - MATCH,PROXIES
