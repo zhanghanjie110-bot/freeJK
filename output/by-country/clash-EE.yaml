@@ -5,16 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
-  server: render.com
-  port: 2095
+  server: 196.198.111.206
+  port: 8443
   udp: true
   type: vless
-  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
-  network: httpupgrade
-  httpupgrade-opts:
-    path: /
-    headers:
-      Host: xn--alspeedtest.net.onlinewebsite24.ir
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6b128932-v4.cervantes.org.uk
+  skip-cert-verify: true
+  client-fingerprint: edge
 - name: 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
   server: 2.27.243.120
   port: 443
@@ -31,31 +31,16 @@ proxies:
     headers:
       Host: ''
 - name: 🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe
-  server: 185.255.115.82
-  port: 443
+  server: render.com
+  port: 2095
   udp: true
   type: vless
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  tls: true
-  reality-opts:
-    public-key: Dp-CkJEX7LdxCu4A2YZoYMky4DW2IaVb7xf59JzW-xk
-    short-id: 387cae96238a0ff2
-  servername: 0ae841g.ee3.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: c202f45df63d
-- name: 🇪🇪 爱沙尼亚 (Estonia) 04 - xiaohe
-  server: 196.198.111.197
-  port: 8443
-  udp: true
-  type: vless
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 6b128932-v4.cervantes.org.uk
-  skip-cert-verify: false
-  client-fingerprint: edge
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /
+    headers:
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -64,7 +49,6 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
   - 🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe
-  - 🇪🇪 爱沙尼亚 (Estonia) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -73,6 +57,5 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
   - 🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe
-  - 🇪🇪 爱沙尼亚 (Estonia) 04 - xiaohe
 rules:
 - MATCH,PROXIES
