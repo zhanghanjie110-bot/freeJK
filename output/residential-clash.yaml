@@ -5,33 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
-  server: 104.21.13.229
+  server: 204.138.145.163
   port: 443
   udp: true
   type: vless
-  uuid: 5f11c240-89df-494c-9c81-8b619023bb58
-  tls: true
-  servername: 789156.xyz
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 789156.xyz
-- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe
-  server: gsqsjwwszgbkfgdybf.jiedddym.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: b59b6535-5309-4646-b2ee-b57ed5519c56
-  flow: xtls-rprx-vision
+  uuid: 9e92bb57-2332-4c30-bb97-f269a94e53a3
   tls: true
   reality-opts:
-    public-key: qcVtiURELFeaLP4eenkrgcRSeT55_JdMC0sxIJfH1wo
-    short-id: c30f48f551c0b88d
-  servername: fastcdn.hoyoverse.com
-  client-fingerprint: ios
-- name: 🇹🇷 土耳其 (Turkey) 03 (移动家宽) - xiaohe
+    public-key: SkR5Vn9gdkPsr7MInaC9rkAaJz57VeGN4U2AgXaol0s
+    short-id: 296654cee8d6832e
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+- name: 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaohe
   server: 188.132.174.106
   port: 443
   udp: true
@@ -44,36 +29,19 @@ proxies:
     short-id: 35743ad235e9b7aa
   servername: 6eceedt.tr2.safetunn.shop
   client-fingerprint: firefox
-- name: 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe
-  server: wwzgtysbrdrhflgjddmhxc.jiedddym.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: b59b6535-5309-4646-b2ee-b57ed5519c56
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: wZWWm4s3AKl0Taz_7E49wM_N5orGcsERB9YXqiqngU0
-    short-id: b0953dfd509de692
-  servername: fastcdn.hoyoverse.com
-  client-fingerprint: ios
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 03 (移动家宽) - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 03 (移动家宽) - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaohe
 rules:
 - MATCH,PROXIES

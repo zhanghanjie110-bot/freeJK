@@ -6,22 +6,20 @@
     {
       "type": "vless",
       "tag": "🇺🇸 美国 (United States) 01 (家宽) - xiaohe",
-      "server": "104.21.13.229",
+      "server": "204.138.145.163",
       "server_port": 443,
-      "uuid": "5f11c240-89df-494c-9c81-8b619023bb58",
+      "uuid": "9e92bb57-2332-4c30-bb97-f269a94e53a3",
       "tls": {
         "enabled": true,
-        "server_name": "789156.xyz",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ]
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "789156.xyz"
+        "server_name": "www.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "SkR5Vn9gdkPsr7MInaC9rkAaJz57VeGN4U2AgXaol0s",
+          "short_id": "296654cee8d6832e"
         }
       }
     },
