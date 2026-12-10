@@ -5,11 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  server: 188.132.174.237
-  port: 44309
+  server: 107.161.174.215
+  port: 2089
   udp: true
-  type: vless
-  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
 - name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
   server: 188.132.174.237
   port: 55164
@@ -17,18 +18,17 @@ proxies:
   type: vless
   uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
 - name: 🇹🇷 土耳其 (Turkey) 03 - xiaohe
-  server: 144.31.130.96
+  server: b2f3fet.tr2.safetunn.shop
   port: 443
   udp: true
   type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
+  uuid: d3f69409-2298-4d9f-adf1-c90812f0bffa
   tls: true
   reality-opts:
-    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
-    short-id: 76fcb5564b425e62
-  servername: tr1.nfnpx.online
-  client-fingerprint: chrome
+    public-key: Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE
+    short-id: 246659a22149b0bf
+  servername: b2f3fet.tr2.safetunn.shop
+  client-fingerprint: firefox
 - name: 🇹🇷 土耳其 (Turkey) 04 - xiaohe
   server: direct-turkey.gamecenter-apple.info
   port: 443
