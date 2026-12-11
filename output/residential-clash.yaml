@@ -4,20 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
-  server: 204.138.145.163
+- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe
+  server: 203.74.127.194
+  port: 20005
+  udp: true
+  type: trojan
+  password: aa2a99aedbb0487a
+  sni: it194.pacemakere.com
+  skip-cert-verify: false
+- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe
+  server: 154.9.247.40
   port: 443
   udp: true
   type: vless
-  uuid: 9e92bb57-2332-4c30-bb97-f269a94e53a3
+  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: SkR5Vn9gdkPsr7MInaC9rkAaJz57VeGN4U2AgXaol0s
-    short-id: 296654cee8d6832e
-  servername: www.microsoft.com
+    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
+    short-id: 67e88077ab331caa
+  servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaohe
+- name: 🇹🇷 土耳其 (Turkey) 03 (移动家宽) - xiaohe
   server: 38.17.64.196
   port: 443
   udp: true
@@ -30,29 +38,41 @@ proxies:
     short-id: 35743ad235e9b7aa
   servername: 6eceedt.tr2.safetunn.shop
   client-fingerprint: firefox
-- name: 🇰🇷 韩国 (South Korea) 03 (家宽) - xiaohe
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
+  server: hkff.fzvip1.com
+  port: 27110
+  udp: true
+  type: trojan
+  password: 9ec9f3de-cb43-418e-9377-22e5e404c784
+  sni: hkff.fzvip1.com
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 05 (家宽) - xiaohe
   server: ddrr2.tube-cat.com
   port: 25476
   udp: true
   type: trojan
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: r.KR3.cat.bilibili.com
+  sni: r.kr3.cat.bilibili.com
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaohe
-  - 🇰🇷 韩国 (South Korea) 03 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 03 (移动家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
+  - 🇰🇷 韩国 (South Korea) 05 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaohe
-  - 🇰🇷 韩国 (South Korea) 03 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 03 (移动家宽) - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaohe
+  - 🇰🇷 韩国 (South Korea) 05 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES

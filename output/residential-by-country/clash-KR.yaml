@@ -10,7 +10,7 @@ proxies:
   udp: true
   type: trojan
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: r.KR3.cat.bilibili.com
+  sni: r.kr3.cat.bilibili.com
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
