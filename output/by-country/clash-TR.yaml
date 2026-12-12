@@ -5,12 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  server: tr.subscriptionservice.ir
-  port: 2089
+  server: 155.103.70.195
+  port: 26779
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+  type: vmess
+  uuid: 82648b5b-b01f-4bee-b9dd-260144fe6be4
+  alterId: 0
+  cipher: auto
 - name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
   server: trtn.fusetea.ir
   port: 4050
@@ -18,19 +19,6 @@ proxies:
   type: ss
   cipher: chacha20-ietf-poly1305
   password: -f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8
-- name: 🇹🇷 土耳其 (Turkey) 03 - xiaohe
-  server: 90.156.218.126
-  port: 18563
-  udp: true
-  type: vless
-  uuid: fe46a700-2331-4940-9b05-21c9d5ae87b1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc
-    short-id: 89e0494514ec
-  servername: www.oracle.com
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -38,7 +26,6 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -46,6 +33,5 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
 rules:
 - MATCH,PROXIES
