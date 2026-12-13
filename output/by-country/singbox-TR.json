@@ -4,20 +4,31 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
-      "server": "155.103.70.195",
-      "server_port": 26779,
-      "uuid": "82648b5b-b01f-4bee-b9dd-260144fe6be4",
-      "security": "auto"
+      "server": "104.17.116.71",
+      "server_port": 443,
+      "uuid": "50414e45-4c5f-5a45-5553-64fa4cf9e334",
+      "tls": {
+        "enabled": true,
+        "server_name": "ztzo10e1uczs.pasargad7.workers.dev",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/stream/PANEL_ZEUS/64fa4cf9e334/loc-0",
+        "headers": {
+          "Host": "ztzo10e1uczs.pasargad7.workers.dev"
+        }
+      }
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
-      "server": "trtn.fusetea.ir",
-      "server_port": 4050,
-      "method": "chacha20-ietf-poly1305",
-      "password": "-f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8"
+      "server": "shieldheart.safezone.cv",
+      "server_port": 7030,
+      "uuid": "Telegram_MojiVPN",
+      "security": "auto"
     },
     {
       "type": "selector",
