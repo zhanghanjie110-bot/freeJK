@@ -30,15 +30,15 @@
     {
       "type": "vless",
       "tag": "🇨🇿 捷克 (Czech) 02 - xiaohe",
-      "server": "103.112.70.144",
+      "server": "187.52.45.179",
       "server_port": 34812,
-      "uuid": "77fe9ae4-4f51-407e-bfe5-26ea32988f98",
+      "uuid": "a449d403-11e5-4378-a215-b9b3c1c4e21d",
       "tls": {
         "enabled": true,
         "server_name": "cz2.jetstoreapp.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -62,7 +62,7 @@
         "server_name": "www.speedtest.net",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
