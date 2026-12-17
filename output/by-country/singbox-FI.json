@@ -30,7 +30,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -40,8 +40,29 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 04 - xiaohe",
+      "server": "45.15.165.61",
+      "server_port": 443,
+      "uuid": "fab71197-5598-4a76-bbae-2fa987aee399",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fi.nepulsed.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0",
+          "short_id": "2d68a3ea032368b8"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇫🇮 芬兰 (Finland) 05 - xiaohe",
       "server": "107.149.35.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -54,17 +75,17 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 05 - xiaohe",
-      "server": "196.196.208.15",
+      "tag": "🇫🇮 芬兰 (Finland) 06 - xiaohe",
+      "server": "196.196.204.171",
       "server_port": 443,
-      "uuid": "e21179eb-07f0-4ca9-85ad-85abb02f5275",
+      "uuid": "804a5943-d73a-4961-aebc-aa73c8d6515c",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "server_name": "f0d6a8t.fi11.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -75,8 +96,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 06 - xiaohe",
-      "server": "82.41.162.83",
+      "tag": "🇫🇮 芬兰 (Finland) 07 - xiaohe",
+      "server": "109.66.98.77",
       "server_port": 443,
       "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc",
       "tls": {
@@ -90,27 +111,6 @@
           "enabled": true,
           "public_key": "LuOw6zy9Q-yubP35IyR8hYLemzdOJja0GyNJ7BnrchY",
           "short_id": "af4f3fb56565d3cd"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 07 - xiaohe",
-      "server": "82.24.145.146",
-      "server_port": 25346,
-      "uuid": "eb49d7c0-b97f-470a-86eb-323587467980",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn-fi.floweb.club",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "9QqUN8qVyrxdgyhtMiD_-H9NO7iTTMi9y7mG1OmNv1w",
-          "short_id": "f4b172a5760c2a5a"
         }
       }
     },
@@ -136,30 +136,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 09 - xiaohe",
-      "server": "c879ffg.ee4.quillpoint.pics",
-      "server_port": 443,
-      "uuid": "878ef920-0cc1-4d5d-aaaf-fe90b9f1a1ed",
-      "tls": {
-        "enabled": true,
-        "server_name": "c879ffg.ee4.quillpoint.pics",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "FMPfVIMJbnlIqBAWrUMZILNw7WOScCMSUfW48RJvgSQ",
-          "short_id": "86b3b22de18e953d"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "fb24bb6d28dd"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -171,8 +147,7 @@
         "🇫🇮 芬兰 (Finland) 05 - xiaohe",
         "🇫🇮 芬兰 (Finland) 06 - xiaohe",
         "🇫🇮 芬兰 (Finland) 07 - xiaohe",
-        "🇫🇮 芬兰 (Finland) 08 - xiaohe",
-        "🇫🇮 芬兰 (Finland) 09 - xiaohe"
+        "🇫🇮 芬兰 (Finland) 08 - xiaohe"
       ]
     },
     {
@@ -186,8 +161,7 @@
         "🇫🇮 芬兰 (Finland) 05 - xiaohe",
         "🇫🇮 芬兰 (Finland) 06 - xiaohe",
         "🇫🇮 芬兰 (Finland) 07 - xiaohe",
-        "🇫🇮 芬兰 (Finland) 08 - xiaohe",
-        "🇫🇮 芬兰 (Finland) 09 - xiaohe"
+        "🇫🇮 芬兰 (Finland) 08 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
