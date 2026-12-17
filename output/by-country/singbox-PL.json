@@ -7,9 +7,9 @@
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 01 - xiaohe",
       "server": "217.30.10.44",
-      "server_port": 9071,
+      "server_port": 9052,
       "method": "aes-256-cfb",
-      "password": "mENfxTFQpRKKh4As"
+      "password": "jt2ekBNc9HuVtm2a"
     },
     {
       "type": "shadowsocks",
@@ -31,25 +31,25 @@
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 04 - xiaohe",
       "server": "217.30.10.44",
-      "server_port": 9052,
+      "server_port": 9071,
       "method": "aes-256-cfb",
-      "password": "jt2ekBNc9HuVtm2a"
+      "password": "mENfxTFQpRKKh4As"
     },
     {
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 05 - xiaohe",
-      "server": "31.77.75.78.sslip.io",
-      "server_port": 8388,
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "Twv+IASvMUJl7Or3sWhn1ztVXPrNyUp7UOW9YG0kTDo=:6KgFDITwnwyJPqXFRhQO7viuOREWwtYb6WEI1d8dKr8="
+      "server": "217.30.10.44",
+      "server_port": 9063,
+      "method": "aes-256-cfb",
+      "password": "aQqJbtwFGcCCaeL3"
     },
     {
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 06 - xiaohe",
       "server": "217.30.10.44",
-      "server_port": 9042,
+      "server_port": 9099,
       "method": "aes-256-cfb",
-      "password": "S7KwUu7yBy58S3Ga"
+      "password": "7heRqkPG3hg4UnRm"
     },
     {
       "type": "shadowsocks",
@@ -63,9 +63,9 @@
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 08 - xiaohe",
       "server": "217.30.10.44",
-      "server_port": 9099,
+      "server_port": 9042,
       "method": "aes-256-cfb",
-      "password": "7heRqkPG3hg4UnRm"
+      "password": "S7KwUu7yBy58S3Ga"
     },
     {
       "type": "shadowsocks",
@@ -84,48 +84,8 @@
       "password": "tkhHVxxfM2QErBWe"
     },
     {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 11 - xiaohe",
-      "server": "144.31.171.20",
-      "server_port": 443,
-      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl2.omgcloud.ru",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "grpc"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 12 - xiaohe",
-      "server": "31.59.159.25",
-      "server_port": 443,
-      "uuid": "c8d047d7-5818-4495-b1cb-99bf9e58cf68",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "plk.milas.click",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY",
-          "short_id": "4fa44664f6a566d3"
-        }
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇵🇱 波兰 (Poland) 13 - xiaohe",
+      "tag": "🇵🇱 波兰 (Poland) 11 - xiaohe",
       "server": "178.95.224.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -137,29 +97,36 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 14 - xiaohe",
-      "server": "82.24.145.177",
-      "server_port": 443,
-      "uuid": "294fac92-5925-4c67-b660-5b7f0a58320f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "6a64d6t.pl1.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA",
-          "short_id": "ade1cf236f098397"
+      "type": "vmess",
+      "tag": "🇵🇱 波兰 (Poland) 12 - xiaohe",
+      "server": "54.37.131.126",
+      "server_port": 80,
+      "uuid": "d6f852a4-7eee-4d79-bca6-824e52193ba1",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "google.whatsapp.snapp.torob.basalam.hesanid8.ir."
         }
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇵🇱 波兰 (Poland) 13 - xiaohe",
+      "server": "178.95.224.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 15 - xiaohe",
+      "tag": "🇵🇱 波兰 (Poland) 14 - xiaohe",
       "server": "178.95.224.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -169,13 +136,28 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
           "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
           "short_id": "d4b7e8c1a9f2b3e5"
         }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 15 - xiaohe",
+      "server": "144.31.171.20",
+      "server_port": 443,
+      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl2.omgcloud.ru",
+        "insecure": false
+      },
+      "transport": {
+        "type": "grpc"
       }
     },
     {
@@ -201,22 +183,14 @@
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 17 - xiaohe",
-      "server": "82.118.22.161",
-      "server_port": 443,
-      "uuid": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
+      "server": "188.130.233.23",
+      "server_port": 8506,
+      "uuid": "878df5a3-3743-433b-b8cf-8120fc62000b",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E",
-          "short_id": "fa3ea655619a3e78"
-        }
+        "server_name": "loravu.karzino-connected.com",
+        "insecure": false
       }
     },
     {
@@ -241,6 +215,14 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 (Poland) 19 - xiaohe",
+      "server": "31.77.75.78.sslip.io",
+      "server_port": 8388,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "Twv+IASvMUJl7Or3sWhn1ztVXPrNyUp7UOW9YG0kTDo=:6KgFDITwnwyJPqXFRhQO7viuOREWwtYb6WEI1d8dKr8="
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -262,7 +244,8 @@
         "🇵🇱 波兰 (Poland) 15 - xiaohe",
         "🇵🇱 波兰 (Poland) 16 - xiaohe",
         "🇵🇱 波兰 (Poland) 17 - xiaohe",
-        "🇵🇱 波兰 (Poland) 18 - xiaohe"
+        "🇵🇱 波兰 (Poland) 18 - xiaohe",
+        "🇵🇱 波兰 (Poland) 19 - xiaohe"
       ]
     },
     {
@@ -286,7 +269,8 @@
         "🇵🇱 波兰 (Poland) 15 - xiaohe",
         "🇵🇱 波兰 (Poland) 16 - xiaohe",
         "🇵🇱 波兰 (Poland) 17 - xiaohe",
-        "🇵🇱 波兰 (Poland) 18 - xiaohe"
+        "🇵🇱 波兰 (Poland) 18 - xiaohe",
+        "🇵🇱 波兰 (Poland) 19 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
