@@ -12,14 +12,7 @@ proxies:
   password: 847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1
   sni: bing.com
   skip-cert-verify: true
-- name: 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
-  server: 123.31.38.177
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 英国 (United Kingdom) 03 (家宽) R64 - xiaohe
+- name: 🇬🇧 英国 (United Kingdom) 02 (家宽) R64 - xiaohe
   server: 87.82.61.106
   port: 52014
   udp: true
@@ -32,6 +25,13 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
+- name: 🇻🇳 越南 (Vietnam) 03 (家宽) - xiaohe
+  server: 123.31.38.177
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe
   server: iikk.j7qe.47mb.a.rros.cc
   port: 9444
@@ -46,8 +46,8 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe
-  - 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
-  - 🇬🇧 英国 (United Kingdom) 03 (家宽) R64 - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 02 (家宽) R64 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 03 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe
 - name: AUTO
   type: url-test
@@ -55,8 +55,8 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe
-  - 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
-  - 🇬🇧 英国 (United Kingdom) 03 (家宽) R64 - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 02 (家宽) R64 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 03 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
