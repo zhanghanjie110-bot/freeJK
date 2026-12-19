@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇷 希腊 (Greece) 01 - xiaohe
-  server: 82.47.179.25
+  server: 82.47.179.16
   port: 52014
   udp: true
   type: vless
@@ -18,7 +18,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇬🇷 希腊 (Greece) 02 - xiaohe
-  server: 82.47.179.16
+  server: 82.47.179.25
   port: 52014
   udp: true
   type: vless
