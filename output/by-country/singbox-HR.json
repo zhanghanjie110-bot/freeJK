@@ -20,8 +20,21 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇭🇷 克罗地亚 (Croatia) 03 - xiaohe",
+      "server": "82.47.142.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇭🇷 克罗地亚 (Croatia) 04 - xiaohe",
       "server": "82.47.142.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -31,7 +44,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -42,7 +55,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇭🇷 克罗地亚 (Croatia) 04 - xiaohe",
+      "tag": "🇭🇷 克罗地亚 (Croatia) 05 - xiaohe",
       "server": "82.47.142.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -52,7 +65,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -63,9 +76,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇭🇷 克罗地亚 (Croatia) 05 - xiaohe",
-      "server": "82.47.142.6",
-      "server_port": 11371,
+      "tag": "🇭🇷 克罗地亚 (Croatia) 06 - xiaohe",
+      "server": "82.47.142.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -83,7 +96,8 @@
         "🇭🇷 克罗地亚 (Croatia) 02 - xiaohe",
         "🇭🇷 克罗地亚 (Croatia) 03 - xiaohe",
         "🇭🇷 克罗地亚 (Croatia) 04 - xiaohe",
-        "🇭🇷 克罗地亚 (Croatia) 05 - xiaohe"
+        "🇭🇷 克罗地亚 (Croatia) 05 - xiaohe",
+        "🇭🇷 克罗地亚 (Croatia) 06 - xiaohe"
       ]
     },
     {
@@ -94,7 +108,8 @@
         "🇭🇷 克罗地亚 (Croatia) 02 - xiaohe",
         "🇭🇷 克罗地亚 (Croatia) 03 - xiaohe",
         "🇭🇷 克罗地亚 (Croatia) 04 - xiaohe",
-        "🇭🇷 克罗地亚 (Croatia) 05 - xiaohe"
+        "🇭🇷 克罗地亚 (Croatia) 05 - xiaohe",
+        "🇭🇷 克罗地亚 (Croatia) 06 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
