@@ -10,7 +10,7 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: 0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw=
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   server: xinnusvpn.duckdns.org
   port: 8443
@@ -51,6 +51,47 @@ proxies:
   servername: static.rutube.ru
   client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  server: 185.86.145.118
+  port: 2053
+  udp: true
+  type: vless
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  tls: true
+  servername: smallyak.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /api/v2/events
+    headers:
+      Host: smallyak.com
+- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
+  server: smallyak.com
+  port: 2053
+  udp: true
+  type: vless
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  tls: true
+  servername: smallyak.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /api/v2/events
+    headers:
+      Host: smallyak.com
+- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
+  server: 45.131.41.209
+  port: 443
+  udp: true
+  type: vless
+  uuid: 188f83ee-2c07-410e-b4fa-186cd4e85c19
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE
+    short-id: 468c24cd9125cb78
+  servername: park-notes.online
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
   server: cdn.dobrotogether.fun
   port: 443
   udp: true
@@ -75,6 +116,9 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -85,5 +129,8 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
 rules:
 - MATCH,PROXIES
