@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇮🇳 印度 (India) 01 - xiaohe",
-      "server": "155.117.141.9",
+      "server": "155.117.141.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇮🇳 印度 (India) 02 - xiaohe",
-      "server": "155.117.141.18",
+      "server": "155.117.141.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -65,7 +65,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -90,8 +90,8 @@
     {
       "type": "vmess",
       "tag": "🇮🇳 印度 (India) 07 - xiaohe",
-      "server": "155.117.141.6",
-      "server_port": 11371,
+      "server": "155.117.141.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -103,8 +103,8 @@
     {
       "type": "vmess",
       "tag": "🇮🇳 印度 (India) 08 - xiaohe",
-      "server": "155.117.141.8",
-      "server_port": 1270,
+      "server": "155.117.141.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -134,6 +134,18 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "🇮🇳 印度 (India) 10 - xiaohe",
+      "server": "152.175.12.244",
+      "server_port": 55619,
+      "password": "02e79dc6-40ed-41f6-b810-1c59980da3fe",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -146,7 +158,8 @@
         "🇮🇳 印度 (India) 06 - xiaohe",
         "🇮🇳 印度 (India) 07 - xiaohe",
         "🇮🇳 印度 (India) 08 - xiaohe",
-        "🇮🇳 印度 (India) 09 - xiaohe"
+        "🇮🇳 印度 (India) 09 - xiaohe",
+        "🇮🇳 印度 (India) 10 - xiaohe"
       ]
     },
     {
@@ -161,7 +174,8 @@
         "🇮🇳 印度 (India) 06 - xiaohe",
         "🇮🇳 印度 (India) 07 - xiaohe",
         "🇮🇳 印度 (India) 08 - xiaohe",
-        "🇮🇳 印度 (India) 09 - xiaohe"
+        "🇮🇳 印度 (India) 09 - xiaohe",
+        "🇮🇳 印度 (India) 10 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

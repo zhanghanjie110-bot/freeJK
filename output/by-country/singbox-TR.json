@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
-      "server": "168.222.66.9",
+      "server": "leviko-tr1857.shopingggg.ir",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
-      "server": "168.222.66.18",
+      "server": "168.222.66.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,8 +22,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇷 土耳其 (Turkey) 03 - xiaohe",
-      "server": "168.222.66.17",
-      "server_port": 1270,
+      "server": "168.222.66.15",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -35,8 +35,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇷 土耳其 (Turkey) 04 - xiaohe",
-      "server": "168.222.66.15",
-      "server_port": 11371,
+      "server": "168.222.66.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -67,8 +67,29 @@
       }
     },
     {
-      "type": "trojan",
+      "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 06 - xiaohe",
+      "server": "185.215.247.166",
+      "server_port": 443,
+      "uuid": "fa84ac51-da15-41d3-846f-7a89b92332e9",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.yahoo.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "YmHjZINwVCcN7d_OmNrppS_zK3s_VF25XwcEml-z6Fs",
+          "short_id": "6a8b59d74c19a6bf"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇹🇷 土耳其 (Turkey) 07 - xiaohe",
       "server": "152.175.12.244",
       "server_port": 55619,
       "password": "2c9c8720-b76c-4249-a4dc-612732d6a469",
@@ -76,27 +97,6 @@
         "enabled": true,
         "server_name": "www.biliimg.com",
         "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 07 - xiaohe",
-      "server": "79.182.72.146",
-      "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "6eceedt.tr2.safetunn.shop",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
-          "short_id": "35743ad235e9b7aa"
-        }
       }
     },
     {
