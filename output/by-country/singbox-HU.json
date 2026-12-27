@@ -27,7 +27,7 @@
     {
       "type": "vmess",
       "tag": "🇭🇺 匈牙利 (Hungary) 02 - xiaohe",
-      "server": "87.229.35.17",
+      "server": "87.229.35.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -49,7 +49,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -61,7 +61,7 @@
     {
       "type": "vmess",
       "tag": "🇭🇺 匈牙利 (Hungary) 04 - xiaohe",
-      "server": "87.229.35.8",
+      "server": "87.229.35.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",

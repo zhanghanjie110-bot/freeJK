@@ -30,10 +30,10 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇲🇩 摩尔多瓦 (Moldova) 04 - xiaohe
-  server: 158.173.196.70
-  port: 11371
+  server: 158.173.196.81
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -56,8 +56,8 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇲🇩 摩尔多瓦 (Moldova) 06 - xiaohe
-  server: 158.173.196.72
-  port: 1270
+  server: 158.173.196.70
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -67,7 +67,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇲🇩 摩尔多瓦 (Moldova) 07 - xiaohe
-  server: 158.173.196.81
+  server: 158.173.196.72
   port: 1270
   udp: true
   type: vmess
