@@ -12,10 +12,19 @@
       "security": "auto",
       "transport": {
         "type": "ws",
-        "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm",
-        "headers": {
-          "Host": "www.bing.com"
-        }
+        "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm"
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇯🇵 日本 (Japan) 02 (家宽) - xiaohe",
+      "server": "sclass-01.catcat321.com",
+      "server_port": 20004,
+      "password": "7ad79fc1-d708-45cb-8bfc-a3cbe1400957",
+      "tls": {
+        "enabled": true,
+        "server_name": "sclass-01.catcat321.com",
+        "insecure": true
       }
     },
     {
@@ -23,14 +32,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 日本 (Japan) 01 (家宽) - xiaohe"
+        "🇯🇵 日本 (Japan) 01 (家宽) - xiaohe",
+        "🇯🇵 日本 (Japan) 02 (家宽) - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 日本 (Japan) 01 (家宽) - xiaohe"
+        "🇯🇵 日本 (Japan) 01 (家宽) - xiaohe",
+        "🇯🇵 日本 (Japan) 02 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
