@@ -12,6 +12,17 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  server: 136.176.124.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   server: 136.176.124.7
   port: 52014
   udp: true
@@ -24,25 +35,36 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  server: 136.176.124.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
   server: 130.49.189.158
   port: 43558
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: 0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw=
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
 - name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  server: 84.75.64.108
+  port: 443
+  udp: true
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY
+    short-id: 44c5c40fa91e2b97
+  servername: bcd707t.es21.hopnode.icu
+  client-fingerprint: ''
+- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
+  server: 194.26.229.207
+  port: 2200
+  udp: true
+  type: vless
+  uuid: f2d2907c-1d74-43eb-8fd2-fc55dfd92427
+  network: ws
+  ws-opts:
+    path: /v1
+- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
   server: xinnusvpn.duckdns.org
   port: 8443
   udp: true
@@ -57,8 +79,8 @@ proxies:
     path: /wsnl
     headers:
       Host: xinnusvpn.duckdns.org
-- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
-  server: 91.215.42.128
+- name: 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
+  server: cdn.dobrotogether.fun
   port: 443
   udp: true
   type: vless
@@ -72,32 +94,16 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.dobrotogether.fun
-- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
-  server: 72.56.247.88
-  port: 457
-  udp: true
-  type: vless
-  uuid: 1b8a3382-bd9c-4d7b-9975-ee45e7b4590b
-  tls: true
-  servername: s12.24buratino.ru
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: buratino
-- name: 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
-  server: 84.75.64.108
+- name: 🇷🇺 俄罗斯 (Russia) 09 - xiaohe
+  server: 81.163.22.114
   port: 443
   udp: true
   type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  flow: xtls-rprx-vision
+  uuid: 00000000-0000-0001-0000-000000000000
   tls: true
-  reality-opts:
-    public-key: WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY
-    short-id: 44c5c40fa91e2b97
-  servername: bcd707t.es21.hopnode.icu
-  client-fingerprint: ''
+  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
+  skip-cert-verify: false
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -111,6 +117,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 09 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -124,5 +131,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 09 - xiaohe
 rules:
 - MATCH,PROXIES
