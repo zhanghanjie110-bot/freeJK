@@ -25,9 +25,41 @@
       }
     },
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇦🇪 阿联酋 (UAE) 02 - xiaohe",
-      "server": "uae.unixzone.us",
+      "server": "45.92.160.85",
+      "server_port": 8443,
+      "password": "1Bao3iudBk7TXRea",
+      "tls": {
+        "enabled": true,
+        "server_name": "ru4-selfsni-node.nekopass.ru",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 03 - xiaohe",
+      "server": "31.58.191.140",
+      "server_port": 8443,
+      "uuid": "ddba5bcc-f901-4188-bdb1-a1e725463763",
+      "tls": {
+        "enabled": true,
+        "server_name": "aws.amazon.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc",
+          "short_id": "75add29ad308a69f"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 04 - xiaohe",
+      "server": "84.235.244.108",
       "server_port": 22573,
       "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
       "transport": {
@@ -40,7 +72,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 03 - xiaohe",
+      "tag": "🇦🇪 阿联酋 (UAE) 05 - xiaohe",
       "server": "95.174.68.18",
       "server_port": 443,
       "uuid": "495b36e0-5743-4223-bf64-c910c5d41a45",
@@ -56,50 +88,6 @@
           "enabled": true,
           "public_key": "xTLGeZ8bGEyKrtZayhufEZL3jnmmD6XQTkjL7A3TiGs",
           "short_id": "c074ddac9d44e25d"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 04 - xiaohe",
-      "server": "157.22.19.8",
-      "server_port": 8443,
-      "uuid": "b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c",
-      "tls": {
-        "enabled": true,
-        "server_name": "res.cdn.office.net",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "WtLZK1KyhSpI3K-R4M3sLAHWPOgGPMgkL6RneL0OfCY",
-          "short_id": ""
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "TunService"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 05 - xiaohe",
-      "server": "31.58.191.140",
-      "server_port": 8443,
-      "uuid": "ddba5bcc-f901-4188-bdb1-a1e725463763",
-      "tls": {
-        "enabled": true,
-        "server_name": "aws.amazon.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc",
-          "short_id": "75add29ad308a69f"
         }
       }
     },

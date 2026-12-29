@@ -15,7 +15,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -69,7 +69,7 @@
         "server_name": "igra.njservice.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -87,26 +87,29 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "vmess",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaohe",
+      "server": "103.225.22.54",
+      "server_port": 56780,
+      "uuid": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm",
+        "headers": {
+          "Host": "www.bing.com"
+        }
+      }
+    },
+    {
       "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaohe",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - xiaohe",
       "server": "iikk.j7qe.47mb.a.rros.cc",
       "server_port": 9444,
       "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
       "tls": {
         "enabled": true,
         "server_name": "iikk.j7qe.47mb.a.rros.cc",
-        "insecure": true
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇯🇵 日本 (Japan) 07 (家宽) - xiaohe",
-      "server": "sclass-01.catcat321.com",
-      "server_port": 20004,
-      "password": "7ad79fc1-d708-45cb-8bfc-a3cbe1400957",
-      "tls": {
-        "enabled": true,
-        "server_name": "sclass-01.catcat321.com",
         "insecure": true
       }
     },
@@ -120,8 +123,8 @@
         "🇯🇵 日本 (Japan) 03 (家宽) - xiaohe",
         "🇵🇱 波兰 (Poland) 04 (移动家宽) - xiaohe",
         "🇻🇳 越南 (Vietnam) 05 (家宽) - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaohe",
-        "🇯🇵 日本 (Japan) 07 (家宽) - xiaohe"
+        "🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - xiaohe"
       ]
     },
     {
@@ -133,8 +136,8 @@
         "🇯🇵 日本 (Japan) 03 (家宽) - xiaohe",
         "🇵🇱 波兰 (Poland) 04 (移动家宽) - xiaohe",
         "🇻🇳 越南 (Vietnam) 05 (家宽) - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaohe",
-        "🇯🇵 日本 (Japan) 07 (家宽) - xiaohe"
+        "🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
