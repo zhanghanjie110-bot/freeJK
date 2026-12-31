@@ -43,19 +43,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇪 爱尔兰 (Ireland) 05 - xiaohe
-  server: 34.255.236.200
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
-  tls: true
-  servername: aws23-5f99.ir-learn.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
-- name: 🇮🇪 爱尔兰 (Ireland) 06 - xiaohe
   server: 151.245.149.7
   port: 52014
   udp: true
@@ -67,7 +54,18 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
+- name: 🇮🇪 爱尔兰 (Ireland) 06 - xiaohe
+  server: 151.245.149.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇮🇪 爱尔兰 (Ireland) 07 - xiaohe
   server: 149.33.28.231
   port: 443
@@ -95,6 +93,19 @@ proxies:
   ws-opts:
     path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
 - name: 🇮🇪 爱尔兰 (Ireland) 09 - xiaohe
+  server: 34.255.236.200
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
+  tls: true
+  servername: aws23-5f99.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
+- name: 🇮🇪 爱尔兰 (Ireland) 10 - xiaohe
   server: aws22-55f9.ir-learn.com
   port: 443
   udp: true
@@ -107,7 +118,7 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=kpstb9kellqitkw6ozatix4tljfm503fbha83r6ei3jcc7me00zz1p285s2kphdj
-- name: 🇮🇪 爱尔兰 (Ireland) 10 - xiaohe
+- name: 🇮🇪 爱尔兰 (Ireland) 11 - xiaohe
   server: 63.33.112.153
   port: 443
   udp: true
@@ -134,6 +145,7 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 08 - xiaohe
   - 🇮🇪 爱尔兰 (Ireland) 09 - xiaohe
   - 🇮🇪 爱尔兰 (Ireland) 10 - xiaohe
+  - 🇮🇪 爱尔兰 (Ireland) 11 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -149,5 +161,6 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 08 - xiaohe
   - 🇮🇪 爱尔兰 (Ireland) 09 - xiaohe
   - 🇮🇪 爱尔兰 (Ireland) 10 - xiaohe
+  - 🇮🇪 爱尔兰 (Ireland) 11 - xiaohe
 rules:
 - MATCH,PROXIES

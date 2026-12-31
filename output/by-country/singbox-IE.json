@@ -56,29 +56,6 @@
     {
       "type": "vless",
       "tag": "🇮🇪 爱尔兰 (Ireland) 05 - xiaohe",
-      "server": "34.255.236.200",
-      "server_port": 443,
-      "uuid": "8ebb90ec-bc3e-4a67-b230-040cb9fd2229",
-      "tls": {
-        "enabled": true,
-        "server_name": "aws23-5f99.ir-learn.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 06 - xiaohe",
       "server": "151.245.149.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -88,13 +65,26 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
           "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
           "short_id": "d4b7e8c1a9f2b3e5"
         }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 06 - xiaohe",
+      "server": "151.245.149.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -144,6 +134,29 @@
     {
       "type": "vless",
       "tag": "🇮🇪 爱尔兰 (Ireland) 09 - xiaohe",
+      "server": "34.255.236.200",
+      "server_port": 443,
+      "uuid": "8ebb90ec-bc3e-4a67-b230-040cb9fd2229",
+      "tls": {
+        "enabled": true,
+        "server_name": "aws23-5f99.ir-learn.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 10 - xiaohe",
       "server": "aws22-55f9.ir-learn.com",
       "server_port": 443,
       "uuid": "dc928b4f-eb57-4323-922f-431402cfb5b6",
@@ -166,7 +179,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 10 - xiaohe",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 11 - xiaohe",
       "server": "63.33.112.153",
       "server_port": 443,
       "uuid": "3ef6bee2-dfba-4f2f-8248-885178ac17e4",
@@ -194,7 +207,8 @@
         "🇮🇪 爱尔兰 (Ireland) 07 - xiaohe",
         "🇮🇪 爱尔兰 (Ireland) 08 - xiaohe",
         "🇮🇪 爱尔兰 (Ireland) 09 - xiaohe",
-        "🇮🇪 爱尔兰 (Ireland) 10 - xiaohe"
+        "🇮🇪 爱尔兰 (Ireland) 10 - xiaohe",
+        "🇮🇪 爱尔兰 (Ireland) 11 - xiaohe"
       ]
     },
     {
@@ -210,7 +224,8 @@
         "🇮🇪 爱尔兰 (Ireland) 07 - xiaohe",
         "🇮🇪 爱尔兰 (Ireland) 08 - xiaohe",
         "🇮🇪 爱尔兰 (Ireland) 09 - xiaohe",
-        "🇮🇪 爱尔兰 (Ireland) 10 - xiaohe"
+        "🇮🇪 爱尔兰 (Ireland) 10 - xiaohe",
+        "🇮🇪 爱尔兰 (Ireland) 11 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
