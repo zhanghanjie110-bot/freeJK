@@ -36,7 +36,7 @@
         "server_name": "www.ubuntu.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,

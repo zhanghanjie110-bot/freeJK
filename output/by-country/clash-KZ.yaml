@@ -25,17 +25,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaohe
-  server: 136.176.125.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - xiaohe
   server: 136.176.125.6
   port: 11371
   udp: true
@@ -46,19 +35,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - xiaohe
-  server: 38.107.234.57
-  port: 8443
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - xiaohe
+  server: 136.176.125.8
+  port: 1270
   udp: true
-  type: vless
-  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: 3h-kazakhstan1.09vpn.com
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless/
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - xiaohe
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - xiaohe
   server: 38.107.234.57
   port: 80
   udp: true
@@ -71,7 +59,7 @@ proxies:
     path: /vmess/
     headers:
       Host: 3h-kazakhstan1.09vpn.com
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 07 - xiaohe
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - xiaohe
   server: 5.180.52.135
   port: 443
   udp: true
@@ -80,7 +68,7 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: kz1.yndx-game.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
@@ -93,7 +81,6 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - xiaohe
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - xiaohe
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - xiaohe
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -105,6 +92,5 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - xiaohe
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - xiaohe
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - xiaohe
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 07 - xiaohe
 rules:
 - MATCH,PROXIES
