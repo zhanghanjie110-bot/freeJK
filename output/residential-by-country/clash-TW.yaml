@@ -18,7 +18,7 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: chrome
 - name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaohe
-  server: 1.165.0.22
+  server: ercefigyhlynzpzaax.ffssslsonline.buzz
   port: 443
   udp: true
   type: vless
